@@ -10,9 +10,10 @@
      - api/track-assessment.js   only { orgType, tier } -> aggregate counters
      - localStorage / AsyncStorage keys q4co-lang, q4co-course-progress
      - Google Fonts <link> in index.html; hosting on Vercel
+     - Vercel Web Analytics (<Analytics /> in src/main.jsx), web only
    ========================================================================= */
 
-export const LEGAL_UPDATED = { en: "October 23, 2026", es: "23 de octubre de 2026" };
+export const LEGAL_UPDATED = { en: "October 25, 2026", es: "25 de octubre de 2026" };
 
 export const CONTACT_EMAILS = ["team@quantum4colorado.org", "quantum4colorado@protonmail.com"];
 
@@ -124,16 +125,16 @@ export const LEGAL = {
   privacy: {
     title: { en: "Privacy Policy", es: "Política de Privacidad" },
     intro: {
-      en: "The short version: we collect very little. There are no accounts, no ads, no analytics, and no tracking cookies. The details are below so you can check us on it.",
-      es: "En resumen: recopilamos muy poco. No hay cuentas, ni anuncios, ni analíticas, ni cookies de seguimiento. Los detalles están abajo para que pueda comprobarlo.",
+      en: "The short version: we collect very little. There are no accounts, no ads, and no tracking cookies. The website uses Vercel Web Analytics to count page views anonymously. The details are below so you can check us on it.",
+      es: "En resumen: recopilamos muy poco. No hay cuentas, ni anuncios, ni cookies de seguimiento. El sitio web usa Vercel Web Analytics para contar las visitas de forma anónima. Los detalles están abajo para que pueda comprobarlo.",
     },
     sections: [
       {
         heading: { en: "What we collect", es: "Qué recopilamos" },
         paragraphs: [
           {
-            en: "Only two things ever reach our server, and only if you use those features:",
-            es: "Solo dos cosas llegan a nuestro servidor, y únicamente si usa esas funciones:",
+            en: "Apart from anonymous page-view analytics, only two things ever reach our server, and only if you use those features:",
+            es: "Aparte de las analíticas anónimas de visitas, solo dos cosas llegan a nuestro servidor, y únicamente si usa esas funciones:",
           },
         ],
         bullets: [
@@ -169,8 +170,8 @@ export const LEGAL = {
         heading: { en: "Who else handles data", es: "Quién más maneja datos" },
         paragraphs: [
           {
-            en: "Three services help run the project. Vercel hosts the site and processes the usual request data, such as your IP address and browser type, to deliver pages and keep things secure. Upstash stores the review queue and the anonymous counters. Google Fonts supplies the web fonts, so Google receives your IP address and browser type when a page loads, like any font request. We don't sell your information and we don't share it for advertising.",
-            es: "Tres servicios ayudan a que el proyecto funcione. Vercel aloja el sitio y procesa los datos habituales de cada solicitud, como su dirección IP y el tipo de navegador, para entregar las páginas y mantenerlas seguras. Upstash guarda la cola de reseñas y los contadores anónimos. Google Fonts ofrece las fuentes web, por lo que Google recibe su dirección IP y el tipo de navegador cuando se carga una página, como en cualquier solicitud de fuentes. No vendemos su información ni la compartimos con fines publicitarios.",
+            en: "Three services help run the project. Vercel hosts the site and processes the usual request data, such as your IP address and browser type, to deliver pages and keep things secure. Vercel also provides Web Analytics on the website, which counts page views and basic visit details such as the page, referrer, country, browser, and device type, without cookies and without following you across other sites. The mobile app does not use it. Upstash stores the review queue and the anonymous counters. Google Fonts supplies the web fonts, so Google receives your IP address and browser type when a page loads, like any font request. We don't sell your information and we don't share it for advertising.",
+            es: "Tres servicios ayudan a que el proyecto funcione. Vercel aloja el sitio y procesa los datos habituales de cada solicitud, como su dirección IP y el tipo de navegador, para entregar las páginas y mantenerlas seguras. Vercel también ofrece Web Analytics en el sitio web, que cuenta las visitas y datos básicos como la página, el origen de la visita, el país, el navegador y el tipo de dispositivo, sin cookies y sin seguirle por otros sitios. La aplicación móvil no lo usa. Upstash guarda la cola de reseñas y los contadores anónimos. Google Fonts ofrece las fuentes web, por lo que Google recibe su dirección IP y el tipo de navegador cuando se carga una página, como en cualquier solicitud de fuentes. No vendemos su información ni la compartimos con fines publicitarios.",
           },
         ],
       },
