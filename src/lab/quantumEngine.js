@@ -106,7 +106,7 @@ export function applyGate(stateVector, gateMatrix, qubitIndex, numQubits) {
   return next;
 }
 
-/* CNOT is a permutation of basis states (a classical XOR conditioned on the
+/* note - CNOT is a permutation of basis states (a classical XOR conditioned on the
    control bit), so it can be applied directly as an index remap rather than
    a general 4x4 multiply — cheaper and just as exact. new[i] = old[i] when
    the control bit of i is 0; when it is 1, new[i] = old[i with target bit
