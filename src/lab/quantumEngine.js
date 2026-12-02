@@ -192,21 +192,7 @@ export function simulateShots(probabilities, numShots = 1000) {
 
 /* --------------------------------- Bloch vector ---------------------------- */
 
-/* Reduced single-qubit Bloch vector for `qubitIndex` within an n-qubit
-   state, via the partial trace over every other qubit:
 
-     rho_q[a][b] = sum over i,j that agree on every bit except qubitIndex,
-                   with bit_q(i)=a, bit_q(j)=b, of amp[i] * conj(amp[j])
-
-   then, using rho = 1/2 (I + x*sigma_x + y*sigma_y + z*sigma_z):
-     x = 2*Re(rho01), y = -2*Im(rho01), z = Re(rho00) - Re(rho11)
-
-   For a pure single-qubit state this reduces to the ordinary Bloch vector.
-   For a qubit entangled with the rest of the system, the reduced state is
-   mixed and the vector's length is correspondingly less than 1 — for a
-   maximally entangled qubit it lands at the origin. That shrinkage is not
-   an approximation artifact; it is the correct physical statement that an
-   entangled qubit has no well-defined pure state of its own. */
 export function getBlochVector(stateVector, qubitIndex, numQubits) {
   const size = stateVector.length;
   const bitPos = numQubits - 1 - qubitIndex;
