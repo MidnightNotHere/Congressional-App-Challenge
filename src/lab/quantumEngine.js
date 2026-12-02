@@ -83,6 +83,7 @@ function bitOf(index, qubitIndex, numQubits) {
   return (index >> bitPos) & 1;
 }
 
+//what is a gate?
 /* Applies a single-qubit gate to `qubitIndex` within an n-qubit state.
    Uses the direct amplitude-pair update: for every pair of basis states
    that differ only in this qubit's bit, the gate's 2x2 matrix mixes their
