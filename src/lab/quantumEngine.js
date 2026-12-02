@@ -1,12 +1,8 @@
 /* =========================================================================
    Quantum4Colorado — quantum state engine
-   A real state-vector simulator: complex arithmetic and linear algebra
-   implemented directly, no external quantum library. This module has no
-   dependency on React or the DOM and is safe to import from a plain Node
-   script for testing.
 
    ---------------------------------------------------------------------
-   CONVENTION (read this before touching the math below)
+   READ THIS ARNAV
 
    Qubit indexing: qubit 0 is the TOP wire in the circuit diagram and is
    the MOST SIGNIFICANT bit of the state-vector index. For n qubits, the
